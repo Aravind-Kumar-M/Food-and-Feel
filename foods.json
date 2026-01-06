@@ -1,0 +1,10 @@
+{
+  "foods": [
+    { "id": 1, "name": "Apple", "type": "Fruit", "isHealthy": true },
+    { "id": 2, "name": "Carrot", "type": "Vegetable", "isHealthy": true },
+    { "id": 3, "name": "Burger", "type": "Fast Food", "isHealthy": false },
+    { "id": 4, "name": "Rice", "type": "Grain", "isHealthy": true },
+    { "id": 5, "name": "Pizza", "type": "Fast Food", "isHealthy": false },
+    { "id": 6, "name": "Milk", "type": "Dairy", "isHealthy": true }
+  ]
+}

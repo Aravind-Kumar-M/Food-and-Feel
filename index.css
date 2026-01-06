@@ -1,0 +1,144 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Food and Feelings - Autism-Friendly Design System */
+
+@layer base {
+  :root {
+    /* Calming primary palette */
+    --background: 210 20% 98%;
+    --foreground: 200 15% 25%;
+
+    /* Soft card backgrounds */
+    --card: 210 30% 96%;
+    --card-foreground: 200 15% 25%;
+
+    --popover: 210 30% 96%;
+    --popover-foreground: 200 15% 25%;
+
+    /* Gentle blue primary */
+    --primary: 200 70% 45%;
+    --primary-foreground: 210 30% 98%;
+
+    /* Warm secondary */
+    --secondary: 25 85% 85%;
+    --secondary-foreground: 25 70% 25%;
+
+    /* Soft muted tones */
+    --muted: 210 25% 92%;
+    --muted-foreground: 200 15% 45%;
+
+    /* Gentle green accent */
+    --accent: 140 60% 75%;
+    --accent-foreground: 140 70% 20%;
+
+    /* Calm destructive */
+    --destructive: 0 65% 65%;
+    --destructive-foreground: 210 30% 98%;
+
+    /* Soft borders */
+    --border: 210 25% 88%;
+    --input: 210 25% 90%;
+    --ring: 200 70% 45%;
+
+    --radius: 1rem;
+
+    /* Food category colors */
+    --fruits: 350 70% 75%;
+    --fruits-foreground: 350 80% 20%;
+    --vegetables: 120 60% 65%;
+    --vegetables-foreground: 120 70% 20%;
+    --proteins: 30 80% 70%;
+    --proteins-foreground: 30 90% 25%;
+    --grains: 45 65% 75%;
+    --grains-foreground: 45 75% 25%;
+    --dairy: 200 50% 80%;
+    --dairy-foreground: 200 60% 25%;
+
+    /* Feeling colors */
+    --happy: 60 100% 75%;
+    --happy-foreground: 60 100% 20%;
+    --calm: 200 60% 70%;
+    --calm-foreground: 200 70% 20%;
+    --energetic: 25 85% 70%;
+    --energetic-foreground: 25 95% 25%;
+    --tired: 220 30% 65%;
+    --tired-foreground: 220 40% 25%;
+    --upset: 0 60% 70%;
+    --upset-foreground: 0 70% 25%;
+
+    /* Gradients */
+    --gradient-warm: linear-gradient(135deg, hsl(25 85% 85%), hsl(60 100% 90%));
+    --gradient-cool: linear-gradient(135deg, hsl(200 70% 85%), hsl(140 60% 85%));
+    --gradient-gentle: linear-gradient(180deg, hsl(210 30% 98%), hsl(210 25% 95%));
+
+    /* Animations */
+    --transition-gentle: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    --bounce-soft: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
